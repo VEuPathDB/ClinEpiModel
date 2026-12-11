@@ -55,7 +55,7 @@
   <constant name="sharedDisplayName_Country">Countries</constant>
 
     <!-- used only in dataexplorer site  -->
-  <constant name="sharedDisplayName_Project_help">Project</constant>
+  <constant name="sharedDisplayName_Project_help">Project affiliations</constant>
   <constant name="sharedDisplayName_InvestigationType_help">For field studies and clinical trials: indicates whether the dataset was generated through observational or experimental investigation.</constant>
   <constant name="sharedDisplayName_StudyDesign_help">For field studies and clinical trials: describes the overall structure and methodology used to conduct the study.</constant>
   <constant name="sharedDisplayName_SampleType_help">Sample type</constant>
